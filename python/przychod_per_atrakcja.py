@@ -21,6 +21,7 @@ query1 = """
     ORDER BY przychod DESC
 """
 df1 = pd.read_sql(query1, conn)
+print(df1)
 df1.plot(kind="bar", x="nazwa", y="przychod", legend=False)
 plt.title("Przychód per atrakcja")
 plt.xlabel("Atrakcja")

@@ -4,3 +4,4 @@ SELECT
 FROM dni
 GROUP BY ocena_pogody
 ORDER BY ocena_pogody;
+
